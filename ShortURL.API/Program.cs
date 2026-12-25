@@ -76,7 +76,7 @@ try
   if (app.Environment.IsDevelopment())
   {
     app.UseOpenApi();
-    app.UseSwaggerUi3();
+    app.UseSwaggerUi();
     app.UseReDoc(config =>
     {
       config.Path = "/redoc";
