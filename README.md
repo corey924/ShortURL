@@ -3,7 +3,7 @@ ShortURL
 
 ## 用途
 
-後端以 .NET 6.0 WebAPI + Service 架構為主體的縮網址小型服務。
+後端以 .NET 10 WebAPI + Service 架構為主體的縮網址小型服務。
 
 ## Features
 
@@ -91,9 +91,16 @@ Response
 
 
 ### Back-end
-* .NET 6.0.2
-* .NET Standard 2.1
-* Entity Framework Core 6.0.2
-* NUnit 3.12.2
-* NSwag.AspNetCore 13.15.10
+* .NET 10 (net10.0)
+* Entity Framework Core 10.0.16
+* NUnit 3.13.2
+* NSwag.AspNetCore 14.6.3
 * Serilog.AspNetCore 5.0.0
+### 後端建置
+
+在儲存庫根目錄使用 .NET 10 SDK（本次驗證版本 10.0.405）執行以下指令。
+
+```powershell
+dotnet build ShortURL.sln
+dotnet test ShortURL.Tests --no-build
+```
